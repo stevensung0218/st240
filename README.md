@@ -70,10 +70,6 @@ status:
   - cidr: 10.128.0.0/14
     hostPrefix: 23
 
-  networkType: OVNKubernetes
-  serviceNetwork:
-  - 172.200.0.0/16
-
 
 
 
