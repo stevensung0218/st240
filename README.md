@@ -54,6 +54,25 @@ h. ISO選擇Full Imeage , ssh key把前面bastion產出的key貼上來後，點�
     a. vm選擇configure地方新增參數 disk.EnableUUID ; Value: true
     b. 三台開始開機會自動按照
 
+#網路配置sample
+
+[root@bason1 ~]# oc get network.config/cluster -o yaml
+
+spec:
+  clusterNetwork:
+  - cidr: 10.128.0.0/14
+    hostPrefix: 23
+  networkType: OVNKubernetes
+  serviceNetwork:
+  - 172.200.0.0/16
+status:
+  clusterNetwork:
+  - cidr: 10.128.0.0/14
+    hostPrefix: 23
+
+  networkType: OVNKubernetes
+  serviceNetwork:
+  - 172.200.0.0/16
 
 
 
